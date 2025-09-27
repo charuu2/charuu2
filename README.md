@@ -27,15 +27,6 @@
 * 🔬 Learn and apply **Deep Learning 🧬 <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="30px"/>  
 
 ---
-
-## 🔥 Highlights  
-
-* 🏆 **1st place** — Netflix Code Heist Hackathon (GFG, Amity University Noida, Sep 2024)  
-* 🥇 **Gold Medal** — NPTEL Technical Communication for Engineers (Top 1%, Score: 90%)  
-* 📚 Projects: Customer Churn Prediction, Movie Recommendation System, Sentiment Analysis, E-Commerce Dashboard  
-
----
-
 ## 🧰 Skills  
 
 <p align="center">
@@ -53,26 +44,6 @@
 
 ---
 
-## 💼 Selected Projects  
-
-### 🎬 Movie Recommendation System  
-* **Tech:** Python, Streamlit, TMDB API  
-* **What:** 🎥 Hybrid (content + collaborative filtering) recommendation; Streamlit demo for movie exploration and personalized suggestions.  
-
-### 📉 Customer Churn Prediction  
-* **Tech:** Python, scikit-learn, XGBoost, Flask  
-* **What:** 🔍 End-to-end pipeline: EDA, feature engineering, SMOTE, RFECV, hyperparameter tuning, deployed as API.  
-
-### 💬 Sentiment Analysis on Amazon Alexa Reviews  
-* **Tech:** NLP, XGBoost, Random Forest  
-* **What:** 📝 Text preprocessing, TF-IDF features, model comparison and interpretation.  
-
-### 📊 E-Commerce Sales & Customer Insights Dashboard  
-* **Tech:** Power BI  
-* **What:** 📈 Dashboard analyzing sales, customer satisfaction, and trends across categories, regions, shipping modes, and order priorities.  
-
----
-
 ## 📈 GitHub Stats  
 
 <p align="center">
@@ -83,19 +54,3 @@
 
 ---
 
-## 🧪 How I build a project  
-
-1. **Problem & Data** 🗂️ — define metrics and success criteria; explore the data.  
-2. **EDA & Features** 📊 — visual analysis, cleaning, handling imbalance.  
-3. **Modeling** 🤖 — baseline models → ensembles → interpretability.  
-4. **Tuning** ⚙️ — cross-validation, hyperparameter search.  
-5. **Deployment** 🚀 — Flask API or Streamlit app with basic monitoring.  
-
----
-
-## ✨ How to reach me  
-
-* 🔗 LinkedIn: [Charu Rajput](www.linkedin.com/in/charu-rajput2)  
-* 📧 Email: `charurajputwork2@gmail.com`  
-
----
