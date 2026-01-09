@@ -44,13 +44,5 @@
 
 ---
 
-## 📈 GitHub Stats  
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=charuu2&show_icons=true&theme=radical" alt="github-stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charuu2&layout=compact&theme=radical" alt="top-langs" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=charuu2&theme=radical" alt="github-streak" />
-</p>
-
----
 
