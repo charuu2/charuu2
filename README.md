@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FF4B4B&height=200&section=header&text=Charu%20Rajput&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="banner" />
 </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](www.linkedin.com/in/charu-rajput2) [![Gmail](https://img.shields.io/badge/Gmail-charurajputwork2@gmail.com-red?logo=gmail)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/charu-rajput2/) [![Gmail](https://img.shields.io/badge/Gmail-charurajputwork2@gmail.com-red?logo=gmail)](#)
 
 ---
 
